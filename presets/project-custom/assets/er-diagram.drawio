@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile compressed="false">
+  <diagram id="relationships" name="ER図">
+    <mxGraphModel dx="1200" dy="830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="page-title" value="ER図｜［対象領域］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=29;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="43" width="1072" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" value="システム名　［システム名］　　対象領域　［サブジェクトエリア］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=16;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="65" y="92" width="1070" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="history-bg" value="" style="rounded=1;arcSize=12;strokeColor=#C4D4E3;fillColor=#F5F8FC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="135" width="1072" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="変更履歴　［更新日］ ｜ ［更新者］ ｜ ［更新概要］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="79" y="137" width="1037" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-01" value="Ent-01  ［参照されるエンティティ］&#xa;［種別］" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="168" y="269" width="316" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-01-keys" value="PK　［主キーの論理名］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-01">
+          <mxGeometry x="13" y="66" width="290" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-02" value="Ent-02  ［参照するエンティティ］&#xa;［種別］" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="738" y="269" width="316" height="122" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-02-keys" value="PK　［主キーの論理名］&#xa;FK　［外部キーの論理名］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-02">
+          <mxGeometry x="13" y="66" width="290" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entity-relationship" value="［関連名］" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Ent-01" target="Ent-02">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-bg" value="" style="rounded=1;arcSize=12;strokeColor=#C4D4E3;fillColor=#F5F8FC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="560" width="1072" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="凡例" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="82" y="570" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge-0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=ERzeroToOne;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="622" as="sourcePoint" />
+            <mxPoint x="162" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-value-0" value="0..1　0または1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="173" y="606" width="145" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=ERmandOne;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="342" y="622" as="sourcePoint" />
+            <mxPoint x="418" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-value-1" value="1　必ず1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="429" y="606" width="145" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=ERzeroToMany;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="598" y="622" as="sourcePoint" />
+            <mxPoint x="674" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-value-2" value="0..*　0以上" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="685" y="606" width="145" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=ERoneToMany;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="854" y="622" as="sourcePoint" />
+            <mxPoint x="930" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-value-3" value="1..*　1以上" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="941" y="606" width="145" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-key" value="PK　主キー　　FK　外部キー　　実線の両端は関連先の件数を示す。" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="84" y="647" width="1018" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="要確認事項　［確定していない関連の必須性、多重度、確認先など］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="64" y="701" width="1072" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="references" value="関連ドキュメント　エンティティ一覧.md ／ エンティティ定義.md" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="64" y="735" width="1072" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="aggregation" name="集計元">
+    <mxGraphModel dx="1200" dy="830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="page-title" value="集計元｜［サマリ名］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=29;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="43" width="1072" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" value="システム名　［システム名］　　対象領域　［サブジェクトエリア］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=16;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="65" y="92" width="1070" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="history-bg" value="" style="rounded=1;arcSize=12;strokeColor=#C4D4E3;fillColor=#F5F8FC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="135" width="1072" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="変更履歴　［更新日］ ｜ ［更新者］ ｜ ［更新概要］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="79" y="137" width="1037" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-02" value="Ent-02  ［集計元エンティティ］&#xa;［種別］" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="160" y="276" width="315" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-02-keys" value="PK　［主キーの論理名］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-02">
+          <mxGeometry x="13" y="66" width="289" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-03" value="Ent-03  ［サマリエンティティ］&#xa;サマリ系" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DDF3EC;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="758" y="276" width="298" height="119" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-03-keys" value="UK　［一意キーの論理名］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-03">
+          <mxGeometry x="13" y="66" width="272" height="47" as="geometry" />
+        </mxCell>
+        <mxCell id="aggregate-source" value="［集計条件・用途］" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=open;dashed=1;dashPattern=7 5;strokeColor=#236A5D;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Ent-02" target="Ent-03">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-bg" value="" style="rounded=1;arcSize=12;strokeColor=#C4D4E3;fillColor=#F5F8FC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="560" width="1072" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="凡例" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="82" y="570" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-derived" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=open;dashed=1;dashPattern=7 5;strokeColor=#236A5D;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="622" as="sourcePoint" />
+            <mxPoint x="162" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-line" value="集計に使う元データから集計結果への依存" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="173" y="605" width="470" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-key" value="UK　一意キー" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="700" y="605" width="400" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="要確認事項　［集計対象、集計単位、更新条件など］" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="64" y="690" width="1072" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="references" value="関連ドキュメント　エンティティ一覧.md ／ エンティティ定義.md" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="64" y="726" width="1072" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

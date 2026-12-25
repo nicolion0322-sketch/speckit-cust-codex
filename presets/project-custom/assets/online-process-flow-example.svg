@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 868" role="img" aria-labelledby="title desc">
+  <title id="title">オンライン処理フローの記入例</title>
+  <desc id="desc">入力ファイルを読み、明細を繰り返し確認する。確認済みの明細をテーブルへ書き込む。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#456781"/>
+    </marker>
+  </defs>
+  <style>
+    text { fill: #183147; font-family: "Yu Gothic UI", Meiryo, sans-serif; font-size: 16px; text-anchor: middle; dominant-baseline: middle; }
+    .node rect, .node path, .node polygon { stroke: #456781; stroke-width: 1.5; fill: #e8f2fa; }
+    .node.decision path { fill: #fff0d9; }
+    .node.terminal rect { fill: #e9f4ef; }
+    .node.table path, .node.file path { fill: #e9f4ef; }
+    .node.table path[fill="none"] { fill: none; }
+    .node.error rect { fill: #fcecea; }
+    .flow, .io { fill: none; stroke: #456781; stroke-width: 1.65; marker-end: url(#arrow); }
+    .io { stroke-dasharray: 5 4; }
+    .edge-label { font-size: 14px; paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
+  </style>
+  <rect width="1020" height="868" fill="#fff"/>
+  <g aria-hidden="true">
+    <path class="flow" data-from="start" data-to="load" d="M490 73 L490 107"/>
+    <path class="io" data-from="file" data-to="load" d="M239 130 L349 130"/>
+    <text class="edge-label" x="294" y="130">検索</text>
+    <path class="flow" data-from="load" data-to="loopStart" d="M490 153 L490 191"/>
+    <path class="flow" data-from="loopStart" data-to="remaining" d="M490 241 L490 281"/>
+    <path class="flow" data-from="remaining" data-to="validate" d="M490 355 L490 390"/>
+    <text class="edge-label" x="581" y="372">未確認の明細あり</text>
+    <path class="flow" data-from="remaining" data-to="loopEnd" d="M320 318 L142 318 L142 609 L452 609"/>
+    <text class="edge-label" x="235" y="318">未確認の明細なし</text>
+    <path class="flow" data-from="validate" data-to="valid" d="M490 436 L490 470"/>
+    <path class="flow" data-from="valid" data-to="remaining" d="M649 507 L704 507 L704 318 L660 318"/>
+    <text class="edge-label" x="706" y="405">正常</text>
+    <path class="flow" data-from="valid" data-to="error" d="M490 544 L490 565 L698 565 L698 588 L717.5 588"/>
+    <text class="edge-label" x="602" y="565">異常</text>
+    <path class="flow" data-from="error" data-to="failed" d="M850 611 L850 653"/>
+    <path class="flow" data-from="loopEnd" data-to="save" d="M490 659 L490 707"/>
+    <path class="io" data-from="save" data-to="data" d="M642.5 730 L749 730"/>
+    <text class="edge-label" x="695" y="730">作成</text>
+    <path class="flow" data-from="save" data-to="done" d="M490 753 L490 800"/>
+  </g>
+  <g>
+    <g id="start" class="node terminal" data-cx="490" data-cy="52" data-width="150" data-height="42">
+      <rect x="415" y="31" width="150" height="42" rx="21"/>
+      <text x="490" y="52">開始</text>
+    </g>
+    <g id="load" class="node process" data-cx="490" data-cy="130" data-width="282" data-height="46">
+      <rect x="349" y="107" width="282" height="46" rx="4"/>
+      <text x="490" y="130">Proc-01 入力ファイルを取得</text>
+    </g>
+    <g id="file" class="node file" data-cx="145" data-cy="130" data-width="188" data-height="64">
+      <path d="M51 98 H239 V158 C180 141 110 171 51 158 Z"/>
+      <text x="145" y="130">入力ファイル名</text>
+    </g>
+    <g id="loopStart" class="node loopStart" data-cx="490" data-cy="216" data-width="276" data-height="50">
+      <polygon points="371 191 609 191 628 241 352 241"/>
+      <text x="490" y="216">Loop-01 明細確認 開始</text>
+    </g>
+    <g id="remaining" class="node decision" data-cx="490" data-cy="318" data-width="340" data-height="74">
+      <path d="M490 281 L660 318 L490 355 L320 318 Z"/>
+      <text x="490" y="318">Cond-01 未確認の明細を判定</text>
+    </g>
+    <g id="validate" class="node process" data-cx="490" data-cy="413" data-width="272" data-height="46">
+      <rect x="354" y="390" width="272" height="46" rx="4"/>
+      <text x="490" y="413">Proc-02 明細を検証</text>
+    </g>
+    <g id="valid" class="node decision" data-cx="490" data-cy="507" data-width="318" data-height="74">
+      <path d="M490 470 L649 507 L490 544 L331 507 Z"/>
+      <text x="490" y="507">Cond-02 検証結果を判定</text>
+    </g>
+    <g id="error" class="node error" data-cx="850" data-cy="588" data-width="265" data-height="46">
+      <rect x="717.5" y="565" width="265" height="46" rx="4"/>
+      <text x="850" y="588">Err-01 エラーを返す</text>
+    </g>
+    <g id="failed" class="node terminal" data-cx="850" data-cy="674" data-width="158" data-height="42">
+      <rect x="771" y="653" width="158" height="42" rx="21"/>
+      <text x="850" y="674">異常終了</text>
+    </g>
+    <g id="loopEnd" class="node loopEnd" data-cx="490" data-cy="634" data-width="276" data-height="50">
+      <polygon points="352 609 628 609 609 659 371 659"/>
+      <text x="490" y="634">Loop-01 明細確認 終了</text>
+    </g>
+    <g id="save" class="node process" data-cx="490" data-cy="730" data-width="305" data-height="46">
+      <rect x="337.5" y="707" width="305" height="46" rx="4"/>
+      <text x="490" y="730">Proc-03 検証済みの明細を保存</text>
+    </g>
+    <g id="data" class="node table" data-cx="854" data-cy="730" data-width="210" data-height="68">
+      <path d="M749 707 C749 692 959 692 959 707 V753 C959 768 749 768 749 753 Z"/><path d="M749 707 C749 722 959 722 959 707" fill="none"/>
+      <text x="854" y="735">登録先テーブル名</text>
+    </g>
+    <g id="done" class="node terminal" data-cx="490" data-cy="821" data-width="158" data-height="42">
+      <rect x="411" y="800" width="158" height="42" rx="21"/>
+      <text x="490" y="821">正常終了</text>
+    </g>
+  </g>
+</svg>

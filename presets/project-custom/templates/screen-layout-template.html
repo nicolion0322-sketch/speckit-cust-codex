@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>画面レイアウト｜[システム名]</title>
+  <style>
+    :root { color-scheme: light; font-family: "Yu Gothic UI", Meiryo, system-ui, sans-serif; color: #172e41; background: #f2f6fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    main { width: min(100% - 2rem, 56rem); margin: 2rem auto 4rem; }
+    h1, h2, h3, p { margin: 0 0 .6rem; }
+    h2 { font-size: 1.25rem; }
+    h3 { font-size: 1rem; }
+    a { color: #165b86; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #2783b2; outline-offset: 2px; }
+    .panel { background: #fff; border: 1px solid #cbd9e4; border-radius: .6rem; padding: clamp(1rem, 3vw, 1.5rem); margin: 1rem 0; scroll-margin-top: 1rem; }
+    .panel:target { border-color: #267da6; }
+    .record { border-collapse: collapse; width: 100%; }
+    .record th, .record td { border-bottom: 1px solid #dbe5ed; padding: .45rem; text-align: left; overflow-wrap: anywhere; }
+    .record th { background: #eef4f8; }
+    .metadata { font-size: .875rem; color: #4b6377; }
+    .mock { margin: 0 0 .85rem; border: 1px solid #b5ccd9; padding: clamp(.8rem, 3vw, 1.35rem); border-radius: .45rem; background: #fbfdff; }
+    .mock h4 { border-bottom: 1px solid #cbd9e4; margin: 0 0 .9rem; padding-bottom: .5rem; font-size: 1.12rem; }
+    .values { display: grid; grid-template-columns: minmax(7rem, .8fr) minmax(0, 2fr); gap: .35rem 1rem; margin: .75rem 0; }
+    dt { font-weight: 600; }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    .field { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; margin: .7rem 0; }
+    .field label { display: block; font-weight: 600; }
+    input { display: block; width: min(100%, 20rem); min-height: 2.55rem; padding: .35rem .55rem; border: 1px solid #7f99ad; border-radius: .25rem; background: white; color: inherit; font: inherit; }
+    .actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1rem; }
+    button { min-height: 2.55rem; padding: .35rem .9rem; border: 1px solid #608299; border-radius: .3rem; background: white; color: inherit; font: inherit; font-weight: 600; }
+    .primary { background: #165b86; border-color: #165b86; color: white; }
+    .danger { background: #9d342e; border-color: #9d342e; color: white; }
+    .message { padding: .55rem .7rem; border: 1px solid #c9837b; border-left: .25rem solid #a43128; border-radius: .2rem; background: #fff3f1; color: #762922; }
+    @media (max-width: 420px) { .values { grid-template-columns: 1fr; gap: .15rem; } dd { margin-bottom: .45rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>画面レイアウト</h1>
+      <p><strong>システム名</strong>　[システム名]</p>
+      <p>[対象範囲・対象端末・適用するUI規約]</p>
+    </header>
+    <section class="panel" aria-labelledby="history-heading">
+      <h2 id="history-heading">変更履歴</h2>
+      <table class="record">
+        <thead><tr><th scope="col">更新日</th><th scope="col">更新者</th><th scope="col">更新概要</th></tr></thead>
+        <tbody>
+          <tr><td>[YYYY-MM-DD]</td><td>[更新者]</td><td>初版作成</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <nav class="panel" id="toc" aria-labelledby="toc-heading">
+      <h2 id="toc-heading">画面目次</h2>
+      <ul>
+        <li><a href="#scr-01">Scr-01 [画面名]</a></li>
+      </ul>
+    </nav>
+    <section class="panel" id="scr-01" aria-labelledby="scr-01-heading">
+      <h2 id="scr-01-heading">Scr-01 [画面名]</h2>
+      <p class="metadata">関連業務 [Biz-xx] ／ 関連機能 [Func-xx]</p>
+      <p>[画面の目的]</p>
+      <h3>通常時のレイアウト</h3>
+      <div class="mock">
+        <h4>[画面見出し]</h4>
+        <!-- 配置に合わせて表示値・入力欄・一覧・操作を組み替える。項目IDは対応する画面と状態で一意にする。 -->
+        <dl class="values">
+          <dt>[表示項目名]</dt><dd>[架空の表示値]</dd>
+        </dl>
+        <div class="field">
+          <div>
+            <label for="scr-01-default-item">[入力項目名]</label>
+            <input id="scr-01-default-item" type="text" value="[サンプル値]">
+          </div>
+        </div>
+        <div class="actions"><button type="button" class="primary">[主操作]</button></div>
+        <!-- 表示が変わる場合は、同じ画面の節に状態名とモックを追加する。 -->
+      </div>
+      <p><a href="#toc">画面目次に戻る</a></p>
+    </section>
+    <section class="panel" aria-labelledby="references-heading">
+      <h2 id="references-heading">関連ドキュメント</h2>
+      <ul>
+        <li><a href="./画面一覧.md">画面一覧</a></li>
+        <li><a href="./画面遷移図.drawio">画面遷移図</a></li>
+      </ul>
+    </section>
+    <section class="panel" aria-labelledby="questions-heading">
+      <h2 id="questions-heading">要確認事項</h2>
+      <table class="record">
+        <thead><tr><th scope="col">画面ID</th><th scope="col">確認内容</th></tr></thead>
+        <tbody>
+          <tr><td>[Scr-xx]</td><td>[確認する表示・操作。確認事項がなければ該当なし]</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

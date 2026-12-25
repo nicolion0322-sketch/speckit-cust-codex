@@ -1,0 +1,8 @@
+# Workspace-local tools
+/.tools/
+
+# Locally installed Preset copies and registry
+/.specify/presets/
+
+# 担当 PJ の参照用ひな型
+/docs-ref/

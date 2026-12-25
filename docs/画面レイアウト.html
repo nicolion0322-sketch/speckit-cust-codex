@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>画面レイアウト｜トラベルシステム</title>
+  <style>
+    :root { color-scheme: light; font-family: "Yu Gothic UI", Meiryo, system-ui, sans-serif; color: #172e41; background: #f2f6fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.6; }
+    main { width: min(100% - 2rem, 56rem); margin: 2rem auto 4rem; }
+    h1, h2, h3, p { margin: 0 0 .6rem; }
+    h2 { font-size: 1.25rem; }
+    h3 { font-size: 1rem; }
+    a { color: #165b86; }
+    a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #2783b2; outline-offset: 2px; }
+    .panel { background: #fff; border: 1px solid #cbd9e4; border-radius: .6rem; padding: clamp(1rem, 3vw, 1.5rem); margin: 1rem 0; scroll-margin-top: 1rem; }
+    .panel:target { border-color: #267da6; }
+    .record { border-collapse: collapse; width: 100%; }
+    .record th, .record td { border-bottom: 1px solid #dbe5ed; padding: .45rem; text-align: left; overflow-wrap: anywhere; }
+    .record th { background: #eef4f8; }
+    .metadata { font-size: .875rem; color: #4b6377; }
+    .mock { margin: 0 0 .85rem; border: 1px solid #b5ccd9; padding: clamp(.8rem, 3vw, 1.35rem); border-radius: .45rem; background: #fbfdff; }
+    .mock h4 { border-bottom: 1px solid #cbd9e4; margin: 0 0 .9rem; padding-bottom: .5rem; font-size: 1.12rem; }
+    .values { display: grid; grid-template-columns: minmax(7rem, .8fr) minmax(0, 2fr); gap: .35rem 1rem; margin: .75rem 0; }
+    dt { font-weight: 600; }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    .field { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; margin: .7rem 0; }
+    .field label { display: block; font-weight: 600; }
+    input { display: block; width: min(100%, 20rem); min-height: 2.55rem; padding: .35rem .55rem; border: 1px solid #7f99ad; border-radius: .25rem; background: white; color: inherit; font: inherit; }
+    .actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1rem; }
+    button { min-height: 2.55rem; padding: .35rem .9rem; border: 1px solid #608299; border-radius: .3rem; background: white; color: inherit; font: inherit; font-weight: 600; }
+    .primary { background: #165b86; border-color: #165b86; color: white; }
+    .danger { background: #9d342e; border-color: #9d342e; color: white; }
+    .message { padding: .55rem .7rem; border: 1px solid #c9837b; border-left: .25rem solid #a43128; border-radius: .2rem; background: #fff3f1; color: #762922; }
+    @media (max-width: 420px) { .values { grid-template-columns: 1fr; gap: .15rem; } dd { margin-bottom: .45rem; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>画面レイアウト</h1>
+      <p><strong>システム名</strong>　トラベルシステム</p>
+      <p>ツアー予約の登録・照会・変更・取消の静的モックです。画面の表示値とエラーメッセージは例です。</p>
+    </header>
+    <section class="panel" aria-labelledby="history-heading">
+      <h2 id="history-heading">変更履歴</h2>
+      <table class="record">
+        <thead><tr><th scope="col">更新日</th><th scope="col">更新者</th><th scope="col">更新概要</th></tr></thead>
+        <tbody>
+          <tr><td>2026-12-24</td><td>Codex</td><td>初版作成</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <nav class="panel" id="toc" aria-labelledby="toc-heading">
+      <h2 id="toc-heading">画面目次</h2>
+      <ul>
+        <li><a href="#scr-01">Scr-01 ツアー予約登録確認画面</a></li>
+        <li><a href="#scr-02">Scr-02 ツアー予約照会画面</a></li>
+        <li><a href="#scr-03">Scr-03 ツアー予約変更画面</a></li>
+        <li><a href="#scr-04">Scr-04 ツアー予約キャンセル画面</a></li>
+      </ul>
+    </nav>
+    <section class="panel" id="scr-01" aria-labelledby="scr-01-heading">
+      <h2 id="scr-01-heading">Scr-01 ツアー予約登録確認画面</h2>
+      <p class="metadata">関連業務 Biz-01 ／ 関連機能 Func-01</p>
+      <p>登録前に、入力済みの予約内容を確認する。</p>
+      <h3>通常時</h3>
+      <div class="mock">
+        <h4>予約内容の確認</h4>
+        <dl class="values">
+          <dt>ツアー名</dt><dd>北信州の自然をめぐる旅</dd>
+          <dt>出発日</dt><dd>2027年2月14日</dd>
+          <dt>参加人数</dt><dd>2名</dd>
+        </dl>
+        <div class="actions"><button type="button" class="primary">登録する</button></div>
+      </div>
+      <h3>登録時の入力エラー</h3>
+      <div class="mock">
+        <h4>予約内容の確認</h4>
+        <p class="message"><strong>入力エラー</strong>　予約内容を確認してから、もう一度登録してください。</p>
+        <dl class="values">
+          <dt>ツアー名</dt><dd>北信州の自然をめぐる旅</dd>
+          <dt>出発日</dt><dd>2027年2月14日</dd>
+          <dt>参加人数</dt><dd>2名</dd>
+        </dl>
+        <div class="actions"><button type="button" class="primary">登録する</button></div>
+      </div>
+      <p><a href="#toc">画面目次に戻る</a></p>
+    </section>
+    <section class="panel" id="scr-02" aria-labelledby="scr-02-heading">
+      <h2 id="scr-02-heading">Scr-02 ツアー予約照会画面</h2>
+      <p class="metadata">関連業務 Biz-01 ／ 関連機能 Func-02</p>
+      <p>予約番号で照会し、予約内容を確認する。</p>
+      <h3>照会結果あり</h3>
+      <div class="mock">
+        <h4>予約照会</h4>
+        <div class="field">
+          <div>
+            <label for="scr-02-reservation-number">予約番号</label>
+            <input id="scr-02-reservation-number" type="text" value="R-202702-0142">
+          </div>
+          <button type="button" class="primary">照会する</button>
+        </div>
+        <dl class="values">
+          <dt>予約番号</dt><dd>R-202702-0142</dd>
+          <dt>ツアー名</dt><dd>北信州の自然をめぐる旅</dd>
+          <dt>出発日</dt><dd>2027年2月14日</dd>
+          <dt>参加人数</dt><dd>2名</dd>
+          <dt>予約状態</dt><dd>確定</dd>
+        </dl>
+        <div class="actions"><button type="button">変更する</button> <button type="button">キャンセルする</button></div>
+      </div>
+      <p><a href="#toc">画面目次に戻る</a></p>
+    </section>
+    <section class="panel" id="scr-03" aria-labelledby="scr-03-heading">
+      <h2 id="scr-03-heading">Scr-03 ツアー予約変更画面</h2>
+      <p class="metadata">関連業務 Biz-01 ／ 関連機能 Func-02、Func-03</p>
+      <p>現在の予約内容を確認し、参加人数を変更する。</p>
+      <h3>通常時</h3>
+      <div class="mock">
+        <h4>予約内容の変更</h4>
+        <dl class="values">
+          <dt>予約番号</dt><dd>R-202702-0142</dd>
+          <dt>ツアー名</dt><dd>北信州の自然をめぐる旅</dd>
+          <dt>出発日</dt><dd>2027年2月14日</dd>
+          <dt>参加人数</dt><dd>2名</dd>
+          <dt>予約状態</dt><dd>確定</dd>
+        </dl>
+        <div class="field">
+          <div>
+            <label for="scr-03-party-size">変更後の参加人数（名）</label>
+            <input id="scr-03-party-size" type="number" value="3">
+          </div>
+        </div>
+        <div class="actions"><button type="button">戻る</button> <button type="button" class="primary">変更を確定する</button></div>
+      </div>
+      <p><a href="#toc">画面目次に戻る</a></p>
+    </section>
+    <section class="panel" id="scr-04" aria-labelledby="scr-04-heading">
+      <h2 id="scr-04-heading">Scr-04 ツアー予約キャンセル画面</h2>
+      <p class="metadata">関連業務 Biz-01 ／ 関連機能 Func-04</p>
+      <p>取消対象の予約を確認し、取消を確定する。</p>
+      <h3>通常時</h3>
+      <div class="mock">
+        <h4>予約のキャンセル</h4>
+        <dl class="values">
+          <dt>予約番号</dt><dd>R-202702-0142</dd>
+          <dt>ツアー名</dt><dd>北信州の自然をめぐる旅</dd>
+          <dt>出発日</dt><dd>2027年2月14日</dd>
+          <dt>参加人数</dt><dd>2名</dd>
+          <dt>予約状態</dt><dd>確定</dd>
+        </dl>
+        <div class="actions"><button type="button">戻る</button> <button type="button" class="danger">取消を確定する</button></div>
+      </div>
+      <p><a href="#toc">画面目次に戻る</a></p>
+    </section>
+    <section class="panel" aria-labelledby="references-heading">
+      <h2 id="references-heading">関連ドキュメント</h2>
+      <ul>
+        <li><a href="./画面一覧.md">画面一覧</a></li>
+        <li><a href="./画面遷移図.drawio">画面遷移図</a></li>
+      </ul>
+    </section>
+    <section class="panel" aria-labelledby="questions-heading">
+      <h2 id="questions-heading">要確認事項</h2>
+      <table class="record">
+        <thead><tr><th scope="col">画面ID</th><th scope="col">確認内容</th></tr></thead>
+        <tbody>
+          <tr><td>Scr-04</td><td>キャンセル操作に独立した確認画面が必要か確認する。サンプルでは、画面遷移図に沿って確認画面を置いている。</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

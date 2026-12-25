@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>帳票レイアウト｜トラベルシステム</title>
+  <style>
+    :root { color-scheme: light; font-family: "Yu Gothic UI", Meiryo, system-ui, sans-serif; color: #172b3d; background: #edf3f8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.55; }
+    main { width: min(100% - 2rem, 54rem); margin: 2rem auto 4rem; }
+    h1, h2, h3, p { margin: 0 0 .65rem; }
+    h2 { font-size: 1.25rem; }
+    a { color: #15567e; }
+    a:focus-visible { outline: 2px solid #15567e; outline-offset: 2px; }
+    .panel, .report-section { margin: 1rem 0; scroll-margin-top: 1rem; }
+    .panel { border: 1px solid #c6d4df; border-radius: .55rem; padding: 1rem 1.25rem; background: #fff; }
+    .report-section:target > .review h2 { color: #15567e; text-decoration: underline; text-underline-offset: .2em; }
+    .review { margin: 1rem 0 .75rem; }
+    .metadata { color: #486277; font-size: .9rem; }
+    .report-page { display: flex; flex-direction: column; width: min(100%, 44rem); margin: 0 auto 1.25rem; padding: clamp(.9rem, 4vw, 2.25rem); border: 1px solid #b9ccda; background: #fff; overflow-wrap: anywhere; }
+    .paper-header { border-bottom: 2px solid #28475f; margin-bottom: .85rem; padding-bottom: .45rem; }
+    .paper-header h3 { font-size: 1.55rem; }
+    .paper-section { margin: .85rem 0; }
+    .paper-section h4 { font-size: 1rem; margin: 0 0 .5rem; }
+    .facts { display: grid; grid-template-columns: minmax(5rem, 1fr) minmax(0, 3fr); margin: .45rem 0; gap: .22rem 1rem; }
+    .facts dt { font-weight: 600; }
+    .facts dd { margin: 0; }
+    table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+    th, td { border: 1px solid #b8cbd9; text-align: left; padding: .28rem .48rem; vertical-align: top; }
+    thead th { background: #ecf2f7; }
+    .number { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .total { text-align: right; font-weight: 700; margin: .65rem 0 0; }
+    .paper-footer { margin-top: auto; padding-top: .65rem; border-top: 1px solid #b8cbd9; font-size: .88rem; }
+    .page-number { text-align: right; margin: 0; }
+    @media screen and (max-width: 480px) {
+      th, td { padding: .22rem; font-size: .78rem; }
+    }
+    @media print {
+      body { background: white; }
+      main { width: 100%; margin: 0; }
+      .preview-only { display: none; }
+      .report-section { margin: 0; }
+      .report-section + .report-section, .report-page + .report-page { break-before: page; }
+      .report-page { width: 100%; margin: 0; padding: 0; border: 0; }
+      .paper-footer { margin-top: .7rem; }
+      thead { display: table-header-group; }
+      tr { break-inside: avoid; }
+    }
+    @page { size: A4 portrait; margin: 14mm; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="preview-only">
+      <h1>帳票レイアウト</h1>
+      <p><strong>システム名</strong>　トラベルシステム</p>
+      <p>PDFの出力を想定した架空のレイアウト見本です。表示確認ではA4縦を仮定しています。</p>
+    </header>
+    <section class="panel preview-only" aria-labelledby="history-heading">
+      <h2 id="history-heading">変更履歴</h2>
+        <table>
+          <thead><tr><th scope="col">更新日</th><th scope="col">更新者</th><th scope="col">更新概要</th></tr></thead>
+          <tbody>
+            <tr><td>2026-12-24</td><td>Codex</td><td>初版作成</td></tr>
+          </tbody>
+        </table>
+    </section>
+    <nav class="panel preview-only" id="toc" aria-labelledby="toc-heading">
+      <h2 id="toc-heading">帳票目次</h2>
+      <ul>
+        <li><a href="#rpt-01">Rpt-01 予約明細票</a></li>
+        <li><a href="#rpt-02">Rpt-02 請求書</a></li>
+      </ul>
+    </nav>
+    <section class="report-section" id="rpt-01" aria-labelledby="rpt-01-heading">
+      <header class="review preview-only">
+        <h2 id="rpt-01-heading">Rpt-01 予約明細票</h2>
+        <p class="metadata">関連業務 Biz-01 ／ 関連機能 Func-01 ／ 出力形式 PDF</p>
+        <p>予約の内容と料金明細を確認するための見本です。通常の1ページ出力を示します。</p>
+      </header>
+      <article class="report-page" aria-label="予約明細票 1ページ目">
+        <header class="paper-header">
+          <h3>予約明細票</h3>
+          <dl class="facts">
+            <dt>予約番号</dt><dd>R-202702-0142</dd>
+            <dt>作成日</dt><dd>2027年2月1日</dd>
+          </dl>
+        </header>
+        <section class="paper-section">
+          <h4>予約内容</h4>
+          <dl class="facts">
+            <dt>ツアー名</dt><dd>北信州の自然をめぐる旅</dd>
+            <dt>出発日</dt><dd>2027年2月14日</dd>
+            <dt>代表者</dt><dd>予約者サンプル 様</dd>
+          </dl>
+        </section>
+        <section class="paper-section">
+          <h4>料金明細</h4>
+        <table>
+          <thead><tr><th scope="col">区分</th><th scope="col" class="number">単価</th><th scope="col" class="number">人数</th><th scope="col" class="number">金額</th></tr></thead>
+          <tbody>
+            <tr><td>大人</td><td class="number">24,000 円</td><td class="number">1名</td><td class="number">24,000 円</td></tr>
+            <tr><td>小人</td><td class="number">16,000 円</td><td class="number">1名</td><td class="number">16,000 円</td></tr>
+          </tbody>
+        </table>
+          <p class="total">料金合計　40,000 円</p>
+        </section>
+        <footer class="paper-footer">
+          <p>お問い合わせ先　予約受付窓口（見本）</p>
+          <p class="page-number">1 / 1</p>
+        </footer>
+      </article>
+      <p class="preview-only"><a href="#toc">帳票目次に戻る</a></p>
+    </section>
+    <section class="report-section" id="rpt-02" aria-labelledby="rpt-02-heading">
+      <header class="review preview-only">
+        <h2 id="rpt-02-heading">Rpt-02 請求書</h2>
+        <p class="metadata">関連業務 Biz-04 ／ 関連機能 Func-05 ／ 出力形式 PDF</p>
+        <p>月次締め後の請求例です。明細を1ページ最大20行と仮定し、明細見出しを繰り返します。請求合計は最終ページに記載します。</p>
+      </header>
+      <article class="report-page" aria-label="請求書 1ページ目">
+        <header class="paper-header">
+          <h3>請求書</h3>
+          <dl class="facts">
+            <dt>請求番号</dt><dd>INV-202701-0081</dd>
+            <dt>発行日</dt><dd>2027年2月1日</dd>
+            <dt>宛先</dt><dd>サンプル旅行企画部 御中</dd>
+            <dt>発行元</dt><dd>トラベルサービス（見本）</dd>
+          </dl>
+        </header>
+        <section class="paper-section">
+          <h4>2027年1月分 請求明細</h4>
+        <table>
+          <thead><tr><th scope="col" class="number">No.</th><th scope="col">予約番号</th><th scope="col">ツアー名</th><th scope="col" class="number">請求額</th></tr></thead>
+          <tbody>
+            <tr><td class="number">1</td><td>R-202701-0310</td><td>北信州の自然をめぐる旅</td><td class="number">24,000 円</td></tr>
+            <tr><td class="number">2</td><td>R-202701-0311</td><td>冬の湖畔と温泉めぐり</td><td class="number">32,000 円</td></tr>
+            <tr><td class="number">3</td><td>R-202701-0312</td><td>歴史街道日帰りツアー</td><td class="number">18,000 円</td></tr>
+            <tr><td class="number">4</td><td>R-202701-0313</td><td>北信州の自然をめぐる旅</td><td class="number">27,500 円</td></tr>
+            <tr><td class="number">5</td><td>R-202701-0314</td><td>冬の湖畔と温泉めぐり</td><td class="number">36,000 円</td></tr>
+            <tr><td class="number">6</td><td>R-202701-0315</td><td>歴史街道日帰りツアー</td><td class="number">21,500 円</td></tr>
+            <tr><td class="number">7</td><td>R-202701-0316</td><td>北信州の自然をめぐる旅</td><td class="number">24,000 円</td></tr>
+            <tr><td class="number">8</td><td>R-202701-0317</td><td>冬の湖畔と温泉めぐり</td><td class="number">32,000 円</td></tr>
+            <tr><td class="number">9</td><td>R-202701-0318</td><td>歴史街道日帰りツアー</td><td class="number">18,000 円</td></tr>
+            <tr><td class="number">10</td><td>R-202701-0319</td><td>北信州の自然をめぐる旅</td><td class="number">27,500 円</td></tr>
+            <tr><td class="number">11</td><td>R-202701-0320</td><td>冬の湖畔と温泉めぐり</td><td class="number">36,000 円</td></tr>
+            <tr><td class="number">12</td><td>R-202701-0321</td><td>歴史街道日帰りツアー</td><td class="number">21,500 円</td></tr>
+            <tr><td class="number">13</td><td>R-202701-0322</td><td>北信州の自然をめぐる旅</td><td class="number">24,000 円</td></tr>
+            <tr><td class="number">14</td><td>R-202701-0323</td><td>冬の湖畔と温泉めぐり</td><td class="number">32,000 円</td></tr>
+            <tr><td class="number">15</td><td>R-202701-0324</td><td>歴史街道日帰りツアー</td><td class="number">18,000 円</td></tr>
+            <tr><td class="number">16</td><td>R-202701-0325</td><td>北信州の自然をめぐる旅</td><td class="number">27,500 円</td></tr>
+            <tr><td class="number">17</td><td>R-202701-0326</td><td>冬の湖畔と温泉めぐり</td><td class="number">36,000 円</td></tr>
+            <tr><td class="number">18</td><td>R-202701-0327</td><td>歴史街道日帰りツアー</td><td class="number">21,500 円</td></tr>
+            <tr><td class="number">19</td><td>R-202701-0328</td><td>北信州の自然をめぐる旅</td><td class="number">24,000 円</td></tr>
+            <tr><td class="number">20</td><td>R-202701-0329</td><td>冬の湖畔と温泉めぐり</td><td class="number">32,000 円</td></tr>
+          </tbody>
+        </table>
+        </section>
+        <footer class="paper-footer">
+          <p>請求明細は次ページに続きます。</p>
+          <p class="page-number">1 / 2</p>
+        </footer>
+      </article>
+      <article class="report-page" aria-label="請求書 2ページ目">
+        <header class="paper-header">
+          <h3>請求書（続き）</h3>
+          <dl class="facts">
+            <dt>請求番号</dt><dd>INV-202701-0081</dd>
+            <dt>発行日</dt><dd>2027年2月1日</dd>
+            <dt>宛先</dt><dd>サンプル旅行企画部 御中</dd>
+          </dl>
+        </header>
+        <section class="paper-section">
+          <h4>2027年1月分 請求明細（続き）</h4>
+        <table>
+          <thead><tr><th scope="col" class="number">No.</th><th scope="col">予約番号</th><th scope="col">ツアー名</th><th scope="col" class="number">請求額</th></tr></thead>
+          <tbody>
+            <tr><td class="number">21</td><td>R-202701-0330</td><td>歴史街道日帰りツアー</td><td class="number">18,000 円</td></tr>
+            <tr><td class="number">22</td><td>R-202701-0331</td><td>北信州の自然をめぐる旅</td><td class="number">27,500 円</td></tr>
+            <tr><td class="number">23</td><td>R-202701-0332</td><td>冬の湖畔と温泉めぐり</td><td class="number">36,000 円</td></tr>
+            <tr><td class="number">24</td><td>R-202701-0333</td><td>歴史街道日帰りツアー</td><td class="number">21,500 円</td></tr>
+          </tbody>
+        </table>
+          <p class="total">請求合計　636,000 円</p>
+        </section>
+        <footer class="paper-footer">
+          <p>お問い合わせ先　請求窓口（見本）</p>
+          <p class="page-number">2 / 2</p>
+        </footer>
+      </article>
+      <p class="preview-only"><a href="#toc">帳票目次に戻る</a></p>
+    </section>
+    <section class="panel preview-only" aria-labelledby="references-heading">
+      <h2 id="references-heading">関連ドキュメント</h2>
+      <ul>
+        <li><a href="./帳票一覧.md">帳票一覧</a></li>
+        <!-- 帳票設計など、実在する関連文書へのリンクを追加する。 -->
+      </ul>
+    </section>
+    <section class="panel preview-only" aria-labelledby="questions-heading">
+      <h2 id="questions-heading">要確認事項</h2>
+        <table>
+          <thead><tr><th scope="col">帳票ID</th><th scope="col">確認内容</th></tr></thead>
+          <tbody>
+            <tr><td>Rpt-01、Rpt-02</td><td>正式な用紙・向きと印刷余白を確認する。</td></tr>
+            <tr><td>Rpt-01</td><td>正本・副本の要否と、版ごとの表示差分を確認する。</td></tr>
+            <tr><td>Rpt-02</td><td>1ページの行数、明細見出しの繰り返し、請求合計の表示位置を確認する。</td></tr>
+          </tbody>
+        </table>
+    </section>
+  </main>
+</body>
+</html>

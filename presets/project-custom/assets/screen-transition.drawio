@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="screen-transition" name="［対象の操作フロー］">
+    <mxGraphModel dx="1260" dy="740" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1260" pageHeight="740" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="画面遷移図" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;fontSize=31;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="38" y="26" width="760" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="システム名：［システム名］" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="39" y="75" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" value="対象：［操作フロー名］" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="39" y="102" width="750" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-box" value="" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=14;fillColor=#FFFFFF;strokeColor=#C1CEDC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="38" y="647" width="1180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="凡例" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="57" y="663" width="74" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-screen" value="Scr-xx／画面名" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=0;whiteSpace=wrap;fillColor=#EAF3FD;strokeColor=#49749D;strokeWidth=2;fontStyle=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="144" y="661" width="157" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-screen-label" value="画面" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="314" y="663" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-end" value="開始・終了" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=45;whiteSpace=wrap;fillColor=#E9F5EF;strokeColor=#638A75;strokeWidth=2;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="412" y="661" width="133" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-connector" value="A" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;ellipse;fillColor=#FFF4D8;strokeColor=#947124;strokeWidth=2;fontStyle=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="595" y="660" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-connector-label" value="同じ記号の接続先へ" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="643" y="663" width="185" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge" value="" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="870" y="678" as="sourcePoint" />
+            <mxPoint x="926" y="678" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-edge-label" value="操作または条件" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="941" y="663" width="207" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
