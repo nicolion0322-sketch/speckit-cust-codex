@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile compressed="false">
+  <diagram id="relationships" name="ER図">
+    <mxGraphModel dx="1200" dy="830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="page-title" value="ER図｜ツアー予約・請求管理" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=29;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="43" width="1072" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" value="システム名　トラベルシステム　　対象領域　顧客管理・ツアー企画・予約管理・請求管理" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=16;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="65" y="92" width="1070" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="history-bg" value="" style="rounded=1;arcSize=12;strokeColor=#C4D4E3;fillColor=#F5F8FC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="135" width="1072" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="変更履歴　2026-12-23 ｜ Codex ｜ 初版作成" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="79" y="137" width="1037" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-01" value="Ent-01  顧客&#xa;マスタ系" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="64" y="221" width="226" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-01-keys" value="PK　顧客ID" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-01">
+          <mxGeometry x="13" y="66" width="200" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-02" value="Ent-02  ツアー&#xa;マスタ系" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="64" y="397" width="226" height="104" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-02-keys" value="PK　ツアーID" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-02">
+          <mxGeometry x="13" y="66" width="200" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-03" value="Ent-03  ツアー予約&#xa;トランザクション系" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="450" y="288" width="234" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-03-keys" value="PK　予約ID&#xa;FK　顧客ID&#xa;FK　ツアーID" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-03">
+          <mxGeometry x="13" y="66" width="208" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-04" value="Ent-04  請求明細&#xa;トランザクション系" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="900" y="288" width="236" height="141" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-04-keys" value="PK 1　請求月&#xa;PK 2　請求明細ID&#xa;FK　　 予約ID" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-04">
+          <mxGeometry x="13" y="66" width="210" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="customer-reservation" value="予約者" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="Ent-01" target="Ent-03">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+            <Array as="points">
+              <mxPoint x="349" y="273" />
+              <mxPoint x="349" y="330.3" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tour-reservation" value="予約対象" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.73;entryDx=0;entryDy=0;" edge="1" parent="1" source="Ent-02" target="Ent-03">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+            <Array as="points">
+              <mxPoint x="372" y="449" />
+              <mxPoint x="372" y="390.93" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="reservation-billing" value="請求対象" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=ERmandOne;endArrow=ERzeroToMany;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Ent-03" target="Ent-04">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-bg" value="" style="rounded=1;arcSize=12;strokeColor=#C4D4E3;fillColor=#F5F8FC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="560" width="1072" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="凡例" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="82" y="570" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge-0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=ERzeroToOne;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="622" as="sourcePoint" />
+            <mxPoint x="162" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-value-0" value="0..1　0または1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="173" y="606" width="145" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=ERmandOne;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="342" y="622" as="sourcePoint" />
+            <mxPoint x="418" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-value-1" value="1　必ず1" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="429" y="606" width="145" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=ERzeroToMany;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="598" y="622" as="sourcePoint" />
+            <mxPoint x="674" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-value-2" value="0..*　0以上" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="685" y="606" width="145" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=ERoneToMany;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="854" y="622" as="sourcePoint" />
+            <mxPoint x="930" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-value-3" value="1..*　1以上" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="941" y="606" width="145" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-key" value="PK　主キー　　FK　外部キー　　実線の両端は関連先の件数を示す。" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="84" y="647" width="1018" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="同一予約・同月の請求明細は最大1件。複合一意制約は Ent-04 の定義を参照。" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="64" y="701" width="1072" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="references" value="関連ドキュメント　エンティティ一覧.md ／ エンティティ定義.md" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="64" y="735" width="1072" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="aggregation" name="集計元">
+    <mxGraphModel dx="1200" dy="830" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="page-title" value="集計元｜月別ツアー請求実績" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=29;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="43" width="1072" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" value="システム名　トラベルシステム　　対象領域　予約管理・請求管理" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=16;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="65" y="92" width="1070" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="history-bg" value="" style="rounded=1;arcSize=12;strokeColor=#C4D4E3;fillColor=#F5F8FC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="135" width="1072" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="history" value="変更履歴　2026-12-23 ｜ Codex ｜ 初版作成" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="79" y="137" width="1037" height="37" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-03" value="Ent-03  ツアー予約&#xa;トランザクション系" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="80" y="225" width="276" height="133" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-03-keys" value="PK　予約ID&#xa;FK　顧客ID&#xa;FK　ツアーID" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-03">
+          <mxGeometry x="13" y="66" width="250" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-04" value="Ent-04  請求明細&#xa;トランザクション系" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DAE9F8;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="80" y="400" width="276" height="133" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-04-keys" value="PK 1　請求月&#xa;PK 2　請求明細ID&#xa;FK　　 予約ID" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-04">
+          <mxGeometry x="13" y="66" width="250" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-05" value="Ent-05  月別ツアー請求実績&#xa;サマリ系" style="swimlane;horizontal=1;startSize=57;rounded=0;container=1;collapsible=0;childLayout=none;html=0;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=13;fontFamily=Meiryo;fontColor=#192D43;fontStyle=1;fontSize=16;strokeColor=#466481;strokeWidth=1.25;fillColor=#DDF3EC;swimlaneFillColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="778" y="315" width="328" height="117" as="geometry" />
+        </mxCell>
+        <mxCell id="Ent-05-keys" value="UK 1　請求月&#xa;UK 2　ツアーID" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;verticalAlign=top;connectable=0;" vertex="1" parent="Ent-05">
+          <mxGeometry x="13" y="66" width="302" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="reservation-aggregate" value="ツアーIDを取得" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=open;dashed=1;dashPattern=7 5;strokeColor=#236A5D;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.32;entryDx=0;entryDy=0;" edge="1" parent="1" source="Ent-03" target="Ent-05">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+            <Array as="points">
+              <mxPoint x="520" y="291.5" />
+              <mxPoint x="520" y="352.44" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="billing-aggregate" value="締め済み明細の件数・金額を集計" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=open;dashed=1;dashPattern=7 5;strokeColor=#236A5D;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.72;entryDx=0;entryDy=0;" edge="1" parent="1" source="Ent-04" target="Ent-05">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0" y="-15" as="offset" />
+            <Array as="points">
+              <mxPoint x="526" y="466.5" />
+              <mxPoint x="526" y="399.24" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-bg" value="" style="rounded=1;arcSize=12;strokeColor=#C4D4E3;fillColor=#F5F8FC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="64" y="560" width="1072" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="凡例" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="82" y="570" width="100" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-derived" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;fontFamily=Meiryo;fontColor=#192D43;strokeColor=#466481;strokeWidth=1.6;startSize=11;endSize=11;fontSize=14;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=open;dashed=1;dashPattern=7 5;strokeColor=#236A5D;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="86" y="622" as="sourcePoint" />
+            <mxPoint x="162" y="622" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-line" value="集計に使う元データから集計結果への依存" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="173" y="605" width="470" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-key" value="UK　一意キー" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="700" y="605" width="400" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="締め済みの請求明細を予約IDで予約と結合し、請求月・ツアーID単位で件数と金額を集計する。" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="64" y="690" width="1072" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="references" value="関連ドキュメント　エンティティ一覧.md ／ エンティティ定義.md" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=wrap;overflow=hidden;strokeColor=none;fillColor=none;spacingLeft=0;fontFamily=Meiryo;fontColor=#192D43;fontSize=14;fontColor=#48617A;" vertex="1" parent="1">
+          <mxGeometry x="64" y="726" width="1072" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

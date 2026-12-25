@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 840" role="img" aria-labelledby="title desc">
+  <title id="title">引落結果反映の処理フロー</title>
+  <desc id="desc">処理は上から下へ進む。左の引落結果と請求明細を検索し、反映処理から右の請求明細を更新する。分岐に失敗すると異常終了を通知する。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#476981"/>
+    </marker>
+  </defs>
+  <style>
+    text { fill: #183147; font-family: "Yu Gothic UI", Meiryo, sans-serif; font-size: 16px; text-anchor: middle; dominant-baseline: middle; }
+    .node rect, .node path { stroke: #476981; stroke-width: 1.5; fill: #e8f2fa; }
+    .node.decision path { fill: #fff0d9; }
+    .node.terminal rect, .node.table path, .node.file path { fill: #e9f4ef; }
+    .node.table .rim { fill: none; }
+    .node.error rect { fill: #fcecea; }
+    .flow, .io { fill: none; stroke: #476981; stroke-width: 1.65; marker-end: url(#arrow); }
+    .io { stroke-dasharray: 5 4; }
+    .edge-label { font-size: 14px; paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
+  </style>
+  <rect width="1110" height="840" fill="#fff"/>
+  <g aria-hidden="true">
+    <path class="flow" data-from="start" data-to="load" d="M530 69 V114"/>
+    <path class="io" data-from="file" data-to="load" d="M254.5 137 H387.5"/>
+    <text class="edge-label" x="321" y="137">検索</text>
+    <path class="flow" data-from="load" data-to="input" d="M530 160 V195"/>
+    <path class="flow" data-from="input" data-to="match" d="M530 267 V305"/>
+    <text class="edge-label" x="566" y="285">正常</text>
+    <path class="flow" data-from="input" data-to="error" d="M701 231 H1080 V728 H1006"/>
+    <text class="edge-label" x="860" y="231">入力不備または取得失敗</text>
+    <path class="io" data-from="readTable" data-to="match" d="M259.5 328 H387.5"/>
+    <text class="edge-label" x="323" y="328">検索</text>
+    <path class="flow" data-from="match" data-to="checked" d="M530 351 V389"/>
+    <path class="flow" data-from="checked" data-to="apply" d="M530 461 V499"/>
+    <text class="edge-label" x="566" y="477">一致</text>
+    <path class="flow" data-from="checked" data-to="error" d="M693 425 H1038 V707 H1006"/>
+    <text class="edge-label" x="843" y="425">不整合または検索失敗</text>
+    <path class="io" data-from="apply" data-to="writeTable" d="M672.5 522 H777"/>
+    <text class="edge-label" x="724" y="522">更新</text>
+    <path class="flow" data-from="apply" data-to="result" d="M530 545 V583"/>
+    <path class="flow" data-from="result" data-to="done" d="M530 655 V695"/>
+    <text class="edge-label" x="566" y="674">正常</text>
+    <path class="flow" data-from="result" data-to="error" d="M693 619 H874 V692"/>
+    <text class="edge-label" x="780" y="619">反映失敗</text>
+    <path class="flow" data-from="error" data-to="failed" d="M874 740 V781"/>
+  </g>
+  <g>
+    <g id="start" class="node terminal" data-cx="530" data-cy="48" data-width="170" data-height="42">
+      <rect x="445" y="27" width="170" height="42" rx="21"/>
+      <text x="530" y="48">開始</text>
+    </g>
+    <g id="load" class="node process" data-cx="530" data-cy="137" data-width="285" data-height="46">
+      <rect x="387.5" y="114" width="285" height="46" rx="4"/>
+      <text x="530" y="137">Proc-01 引落結果を取得</text>
+    </g>
+    <g id="file" class="node file" data-cx="152" data-cy="137" data-width="205" data-height="64">
+      <path d="M49.5 105 H254.5 V166 C188 151 114 178 49.5 166 Z"/>
+      <text x="152" y="137">IF-02 引落結果</text>
+    </g>
+    <g id="input" class="node decision" data-cx="530" data-cy="231" data-width="342" data-height="72">
+      <path d="M530 195 L701 231 L530 267 L359 231 Z"/>
+      <text x="530" y="231">Cond-01 取得・検証結果を判定</text>
+    </g>
+    <g id="match" class="node process" data-cx="530" data-cy="328" data-width="285" data-height="46">
+      <rect x="387.5" y="305" width="285" height="46" rx="4"/>
+      <text x="530" y="328">Proc-02 請求明細と突合</text>
+    </g>
+    <g id="readTable" class="node table" data-cx="152" data-cy="328" data-width="215" data-height="66">
+      <path d="M44.5 305 C44.5 291 259.5 291 259.5 305 V351 C259.5 365 44.5 365 44.5 351 Z"/><path class="rim" d="M44.5 305 C44.5 320 259.5 320 259.5 305"/>
+      <text x="152" y="332">Ent-04 請求明細</text>
+    </g>
+    <g id="checked" class="node decision" data-cx="530" data-cy="425" data-width="326" data-height="72">
+      <path d="M530 389 L693 425 L530 461 L367 425 Z"/>
+      <text x="530" y="425">Cond-02 突合結果を判定</text>
+    </g>
+    <g id="apply" class="node process" data-cx="530" data-cy="522" data-width="285" data-height="46">
+      <rect x="387.5" y="499" width="285" height="46" rx="4"/>
+      <text x="530" y="522">Proc-03 決済状態を反映</text>
+    </g>
+    <g id="writeTable" class="node table" data-cx="884" data-cy="522" data-width="214" data-height="66">
+      <path d="M777 499 C777 485 991 485 991 499 V545 C991 559 777 559 777 545 Z"/><path class="rim" d="M777 499 C777 514 991 514 991 499"/>
+      <text x="884" y="526">Ent-04 請求明細</text>
+    </g>
+    <g id="result" class="node decision" data-cx="530" data-cy="619" data-width="326" data-height="72">
+      <path d="M530 583 L693 619 L530 655 L367 619 Z"/>
+      <text x="530" y="619">Cond-03 反映結果を判定</text>
+    </g>
+    <g id="error" class="node error" data-cx="874" data-cy="716" data-width="264" data-height="48">
+      <rect x="742" y="692" width="264" height="48" rx="4"/>
+      <text x="874" y="716">Err-01 異常終了を通知</text>
+    </g>
+    <g id="done" class="node terminal" data-cx="530" data-cy="716" data-width="166" data-height="42">
+      <rect x="447" y="695" width="166" height="42" rx="21"/>
+      <text x="530" y="716">正常終了</text>
+    </g>
+    <g id="failed" class="node terminal" data-cx="874" data-cy="802" data-width="166" data-height="42">
+      <rect x="791" y="781" width="166" height="42" rx="21"/>
+      <text x="874" y="802">異常終了</text>
+    </g>
+  </g>
+</svg>

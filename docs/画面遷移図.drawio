@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram id="tour-booking-screens" name="ツアー予約の登録・照会・変更・取消">
+    <mxGraphModel dx="1260" dy="740" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="1260" pageHeight="740" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="画面遷移図" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;fontSize=31;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="38" y="26" width="760" height="44" as="geometry" />
+        </mxCell>
+        <mxCell id="system" value="システム名：トラベルシステム" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="39" y="75" width="600" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" value="対象：ツアー予約の登録・照会・変更・取消" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="39" y="102" width="750" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-box" value="" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=14;fillColor=#FFFFFF;strokeColor=#C1CEDC;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="38" y="647" width="1180" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-title" value="凡例" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="57" y="663" width="74" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-screen" value="Scr-xx／画面名" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=0;whiteSpace=wrap;fillColor=#EAF3FD;strokeColor=#49749D;strokeWidth=2;fontStyle=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="144" y="661" width="157" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-screen-label" value="画面" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="314" y="663" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-end" value="開始・終了" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=45;whiteSpace=wrap;fillColor=#E9F5EF;strokeColor=#638A75;strokeWidth=2;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="412" y="661" width="133" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-connector" value="A" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;ellipse;fillColor=#FFF4D8;strokeColor=#947124;strokeWidth=2;fontStyle=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="595" y="660" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-connector-label" value="同じ記号の接続先へ" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="643" y="663" width="185" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="legend-edge" value="" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="870" y="678" as="sourcePoint" />
+            <mxPoint x="926" y="678" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend-edge-label" value="操作または条件" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;" vertex="1" parent="1">
+          <mxGeometry x="941" y="663" width="207" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="register-section" value="予約登録" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="39" y="142" width="220" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="other-section" value="予約照会・変更・取消" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;fontSize=17;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="39" y="298" width="310" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="register-start" value="予約内容を入力済み" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=45;whiteSpace=wrap;fillColor=#E9F5EF;strokeColor=#638A75;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="43" y="189" width="148" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-01" value="Scr-01&#xa;ツアー予約登録確認画面" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=0;whiteSpace=wrap;fillColor=#EAF3FD;strokeColor=#49749D;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="286" y="176" width="226" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="register-end" value="予約登録完了" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=45;whiteSpace=wrap;fillColor=#E9F5EF;strokeColor=#638A75;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="996" y="189" width="153" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="inquiry-start" value="予約照会を開く" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=45;whiteSpace=wrap;fillColor=#E9F5EF;strokeColor=#638A75;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="43" y="397" width="148" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-02" value="Scr-02&#xa;ツアー予約照会画面" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=0;whiteSpace=wrap;fillColor=#EAF3FD;strokeColor=#49749D;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="286" y="383" width="226" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-03" value="Scr-03&#xa;ツアー予約変更画面" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=0;whiteSpace=wrap;fillColor=#EAF3FD;strokeColor=#49749D;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="624" y="340" width="226" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="screen-04" value="Scr-04&#xa;ツアー予約キャンセル画面" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=0;whiteSpace=wrap;fillColor=#EAF3FD;strokeColor=#49749D;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="624" y="502" width="226" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="change-end" value="予約変更完了" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=45;whiteSpace=wrap;fillColor=#E9F5EF;strokeColor=#638A75;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="996" y="351" width="153" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="cancel-end" value="予約キャンセル完了" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;rounded=1;arcSize=45;whiteSpace=wrap;fillColor=#E9F5EF;strokeColor=#638A75;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="996" y="513" width="153" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="return-in" value="A" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;ellipse;fillColor=#FFF4D8;strokeColor=#947124;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="382" y="530" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="return-in-label" value="予約照会へ" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;text;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;spacingLeft=0;align=center;" vertex="1" parent="1">
+          <mxGeometry x="331" y="571" width="138" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="return-change" value="A" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;ellipse;fillColor=#FFF4D8;strokeColor=#947124;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="721" y="439" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="return-cancel" value="A" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;ellipse;fillColor=#FFF4D8;strokeColor=#947124;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="721" y="600" width="34" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="register-review" value="確認画面へ" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="register-start" target="screen-01">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="register-submit" value="登録する（登録成功）" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="screen-01" target="register-end">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="register-error" value="登録する（入力エラー）" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;loopStyle=orthogonalLoopStyle;orthogonalLoop=1;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=0.76;exitY=1;entryX=0.24;entryY=1;" edge="1" parent="1" source="screen-01" target="screen-01">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="458" y="273" />
+              <mxPoint x="340" y="273" />
+            </Array>
+            <mxPoint x="0" y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inquiry-open" value="照会する" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="inquiry-start" target="screen-02">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="to-change" value="変更する" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" edge="1" parent="1" source="screen-02" target="screen-03">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="569" y="400" />
+              <mxPoint x="569" y="373" />
+            </Array>
+            <mxPoint x="0" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="to-cancel" value="キャンセルする" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.75;entryX=0;entryY=0.5;" edge="1" parent="1" source="screen-02" target="screen-04">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="569" y="435" />
+              <mxPoint x="569" y="535" />
+            </Array>
+            <mxPoint x="-56" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="change-save" value="変更を確定する" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="screen-03" target="change-end">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancel-save" value="取消を確定する" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="screen-04" target="cancel-end">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="0" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="change-back" value="戻る" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="screen-03" target="return-change">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="31" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cancel-back" value="戻る" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="screen-04" target="return-cancel">
+          <mxGeometry x="0" relative="1" as="geometry">
+            <mxPoint x="31" y="0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="return-to-inquiry" value="" style="fontFamily=Meiryo;fontColor=#17304B;fontSize=14;html=0;edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;endFill=1;strokeColor=#496580;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="return-in" target="screen-02">
+          <mxGeometry x="0" relative="1" as="geometry">
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

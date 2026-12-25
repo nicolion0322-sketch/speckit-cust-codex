@@ -1,0 +1,43 @@
+schema_version: "1.0"
+
+preset:
+  id: "project-custom"
+  name: "担当 PJ 用 Preset"
+  version: "0.36.1"
+  description: "担当 PJ の成果物に関する原則と文書テンプレートを定義する Preset"
+
+requires:
+  speckit_version: ">=1.5.1"
+
+provides:
+  templates:
+    - type: "template"
+      name: "constitution-template"
+      file: "templates/constitution-template.md"
+      description: "成果物を日本語で作成する原則を定める Constitution テンプレート"
+      strategy: "replace"
+    - type: "template"
+      name: "spec-template"
+      file: "templates/spec-addendum.md"
+      description: "仕様書に担当 PJ の成果物への参照欄を追加する"
+      strategy: "append"
+    - type: "command"
+      name: "speckit.specify"
+      file: "commands/specify-business-flow.md"
+      description: "Specify で担当 PJ の成果物を作成・更新する"
+      strategy: "append"
+    - type: "template"
+      name: "plan-template"
+      file: "templates/plan-addendum.md"
+      description: "実装計画に担当 PJ の設計成果物への参照欄を追加する"
+      strategy: "append"
+    - type: "command"
+      name: "speckit.plan"
+      file: "commands/plan-system-architecture.md"
+      description: "Plan でアクター、システム構成、データ、画面・帳票、オンライン処理、ジョブ、API、コード、メッセージの設計成果物を作成・更新する"
+      strategy: "append"
+    - type: "command"
+      name: "speckit.tasks"
+      file: "commands/tasks-test-plan.md"
+      description: "品質ゲート・テスト計画、テスト観点、ソースコード一覧をImplement向けのタスクへ反映する"
+      strategy: "append"
